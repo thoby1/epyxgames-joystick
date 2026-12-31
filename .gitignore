@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.zip
+*.crt
+*.vsf
+*.bin
+*.d64
+*.prg
+*.log
+/test-runs/
+.ruff_cache/
