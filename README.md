@@ -12,7 +12,7 @@ The patch covers all 37 events in *Summer Games*, *Summer Games II*, *Winter Gam
 ## Install
 
 1. Extract the patch ZIP and keep the `source` folder beside `patch.py`.
-2. Place your legally obtained copy of `epyxgames_crt.zip` beside `patch.py`. Leave the cartridge ZIP compressed.
+2. Place your copy of epyxgames_crt.zip beside patch.py. Leave the cartridge ZIP compressed.
 3. Open a terminal in that folder. Run `py -3 patch.py` on Windows or `python3 patch.py` on Linux or macOS.
 4. Load `epyxgames_joystick.crt` in your C64 emulator or on an EasyFlash cartridge (untested).
 
@@ -55,6 +55,6 @@ Thanks to the [VICE](https://vice-emu.sourceforge.io/) team and the [Batocera](h
 
 This is an unofficial, non-commercial fan project. It is not affiliated with or endorsed by Epyx or the original cartridge developer.
 
-No game files are included. You must provide your own legally obtained copy of the original cartridge image.
+No game files are included. You must have the right to use all five games and the cartridge image used with this patch.
 
 The [MIT license](LICENSE) covers the patch code only. All game titles, trademarks, artwork and original game content belong to their respective rights holders.
